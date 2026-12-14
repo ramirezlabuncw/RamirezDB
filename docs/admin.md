@@ -112,8 +112,8 @@ or sign-in breaks.
 | Allow sign-ups, confirm email | On |
 | Minimum password length | 10, matching `MIN_PASSWORD` in `js/config.js` |
 | Password requirements | Lowercase, uppercase, digits and symbols, matching `js/password.js` |
-| Site URL | `https://sterlingandrew.github.io/RamirezDB/` |
-| Redirect URLs | `https://sterlingandrew.github.io/RamirezDB/**` |
+| Site URL | `https://ramirezlabuncw.github.io/RamirezDB/` |
+| Redirect URLs | `https://ramirezlabuncw.github.io/RamirezDB/**` |
 | Confirm signup email | Body from `supabase/templates/confirmation.html` |
 | CAPTCHA (Attack Protection) | On, Cloudflare Turnstile |
 

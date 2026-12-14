@@ -78,7 +78,7 @@ function main() {
     fileName = file.name;
     const head = new Uint8Array(await file.slice(0, 4).arrayBuffer());
     if (head[0] === 0x50 && head[1] === 0x4b) {
-      return showFatal(['This is an Excel workbook, not a CSV. In Excel, open the sheet with your rows (the template's Data sheet), then File → Save As → "CSV UTF-8 (Comma delimited)" and choose that file.']);
+      return showFatal(['This is an Excel workbook, not a CSV. In Excel, open the sheet with your rows (the template\'s Data sheet), then File → Save As → "CSV UTF-8 (Comma delimited)" and choose that file.']);
     }
     const text = await file.text();
     if (text.includes('�')) {
