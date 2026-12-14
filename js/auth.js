@@ -6,7 +6,7 @@ export const ROLES = ['pending', 'personnel', 'admin'];
 export const MEMBERS = ['personnel', 'admin'];
 
 // A page in the folder the site is served from, e.g.
-// https://sterlingandrew.github.io/RamirezDB/pending.html. Links in auth emails
+// https://ramirezlabuncw.github.io/RamirezDB/pending.html. Links in auth emails
 // must land under a URL in Supabase's redirect allow-list (docs/admin.md, Login settings).
 export const siteUrl = (page) => new URL(page, location.href).href;
 
